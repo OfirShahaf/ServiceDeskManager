@@ -1,4 +1,4 @@
 <Solution>
   <Folder Name="/Solution Items/" />
-  <Project Path="WinFormsApp2/ServiceDeskManager.csproj" />
+  <Project Path="ServiceDeskManager/ServiceDeskManager.csproj" />
 </Solution>
